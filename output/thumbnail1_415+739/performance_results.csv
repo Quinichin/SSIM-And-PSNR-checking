@@ -1,0 +1,4 @@
+Image 1,Image 2,SSIM,MSE,PSNR (dB)
+dualKawase.PNG,gaussian.PNG,0.9453,282.9111,23.6143
+dualKawase.PNG,mix.PNG,0.9811,162.1673,26.0312
+gaussian.PNG,mix.PNG,0.9666,97.1508,28.2563
